@@ -10,6 +10,14 @@ export function Navbar() {
         >
           Parth Singh
         </Link>
+        <Link
+          href="https://docs.google.com/document/d/1-CL4Gj35JTPvH8PfaEhu8iixBXjXB2fx/edit?usp=sharing&ouid=101979117440329129602&rtpof=true&sd=true"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+        >
+          Resume
+        </Link>
       </div>
     </header>
   );

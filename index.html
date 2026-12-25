@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parth Singh — Computer Science &amp; Data Science</title>
+    <meta
+      name="description"
+      content="Portfolio of Parth Singh, a Computer Science student focused on software engineering, backend systems, databases and data science."
+    />
+    <meta property="og:title" content="Parth Singh — Computer Science & Data Science" />
+    <meta
+      property="og:description"
+      content="Portfolio of Parth Singh, a Computer Science student focused on software engineering, backend systems, databases and data science."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://parth-sh.vercel.app/" />
+    <link rel="icon" type="image/svg+xml" href="icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Apply saved theme before paint to avoid flash
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          if (saved === "dark" || saved === "light") {
+            document.documentElement.setAttribute("data-theme", saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="top"></div>
+
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand">Parth Singh</a>
+
+        <nav aria-label="Primary" class="site-nav">
+          <a href="#work" class="nav-link hide-mobile">Work</a>
+          <a href="#about" class="nav-link hide-mobile">About</a>
+          <a href="#skills" class="nav-link hide-mobile">Skills</a>
+          <a
+            href="https://docs.google.com/document/d/1-CL4Gj35JTPvH8PfaEhu8iixBXjXB2fx/edit?usp=sharing&ouid=101979117440329129602&rtpof=true&sd=true"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="nav-link nav-resume"
+            >Resume</a
+          >
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-toggle"
+            aria-label="Switch to dark theme"
+            title="Toggle theme"
+          >
+            <span class="theme-icon" aria-hidden="true"></span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="container">
+      <section class="hero">
+        <h1 class="hero-name">Parth Singh</h1>
+        <p class="hero-role">Computer Science &amp; Data Science</p>
+
+        <p class="hero-intro">
+          I build software, backend systems, and data projects. Focused on
+          full-stack engineering, PostgreSQL, machine learning, and turning raw
+          data into practical applications.
+        </p>
+
+        <div class="hero-links">
+          <a
+            href="https://github.com/parthsingh23"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-link"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/parthsingh23"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-link"
+            >LinkedIn</a
+          >
+          <a href="mailto:parthsingh1866@gmail.com" class="text-link">Email</a>
+          <button
+            type="button"
+            id="copy-email"
+            class="copy-btn"
+            data-email="parthsingh1866@gmail.com"
+          >
+            Copy email
+          </button>
+        </div>
+      </section>
+
+      <section id="work" class="section">
+        <div class="section-head">
+          <h2 class="section-label">Selected Work</h2>
+          <span class="section-meta mono">1 project</span>
+        </div>
+
+        <div class="project-list">
+          <article class="project">
+            <div class="project-head">
+              <h3 class="project-title">
+                <a
+                  href="https://sales-dashboard-ebon-one.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Sales Analytics Platform
+                  <span class="arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </h3>
+              <span class="project-meta mono">Full Stack · Live</span>
+            </div>
+
+            <p class="project-description">
+              A full-stack analytics platform for exploring sales performance
+              through KPIs, revenue trends, product rankings, regional
+              breakdowns, and category analysis.
+            </p>
+
+            <ul class="project-highlights">
+              <li>
+                Interactive sales KPIs, revenue trends, regional and category
+                breakdowns, and top-product analysis.
+              </li>
+              <li>
+                Daily, weekly, and monthly revenue trend analysis with
+                date-range filtering.
+              </li>
+              <li>
+                FastAPI and SQLModel backend with analytics endpoints, SQL
+                aggregations, validation, and CRUD operations.
+              </li>
+              <li>
+                JWT authentication with protected endpoints and admin/viewer
+                role-based access.
+              </li>
+            </ul>
+
+            <p class="project-stack mono">
+              Next.js · TypeScript · FastAPI · PostgreSQL · Supabase · Recharts
+            </p>
+
+            <div class="project-links">
+              <a
+                href="https://sales-dashboard-ebon-one.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+                >Live demo</a
+              >
+              <a
+                href="https://github.com/parthsingh23/SalesDashboard"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link muted"
+                >Frontend repo</a
+              >
+              <a
+                href="https://github.com/parthsingh23/SalesAnalyticsAPI"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link muted"
+                >Backend repo</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="two-col">
+          <h2 class="section-label">About</h2>
+
+          <div class="prose">
+            <p>
+              I&apos;m a Computer Science student focused on software
+              engineering, backend systems, databases, machine learning, and
+              data science.
+            </p>
+            <p>
+              I enjoy building practical applications and understanding how the
+              systems behind them work — from database design and APIs to data
+              analysis and interactive interfaces.
+            </p>
+            <p>
+              Right now, I&apos;m expanding my skills across full-stack
+              development, backend engineering, PostgreSQL, machine learning,
+              and data science.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="two-col">
+          <h2 class="section-label">Skills</h2>
+
+          <dl class="skills-list">
+            <div class="skills-row">
+              <dt>Languages</dt>
+              <dd>Python, SQL, TypeScript, JavaScript, C/C++</dd>
+            </div>
+            <div class="skills-row">
+              <dt>Data &amp; Analytics</dt>
+              <dd>
+                NumPy, Pandas, Matplotlib, Statistics, Data Analysis, Data
+                Visualization
+              </dd>
+            </div>
+            <div class="skills-row">
+              <dt>Backend</dt>
+              <dd>FastAPI, SQLModel, Pydantic, REST APIs, JWT, OAuth2</dd>
+            </div>
+            <div class="skills-row">
+              <dt>Databases</dt>
+              <dd>PostgreSQL, MySQL, Supabase, Database Design</dd>
+            </div>
+            <div class="skills-row">
+              <dt>Frontend</dt>
+              <dd>Next.js, React, Tailwind CSS, HTML, CSS, Recharts</dd>
+            </div>
+            <div class="skills-row">
+              <dt>Tools &amp; Platforms</dt>
+              <dd>Git, GitHub, VS Code, Linux, DevTools, Vercel, Render</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Parth Singh · <span id="year">2026</span></p>
+
+        <div class="footer-links">
+          <a
+            href="https://github.com/parthsingh23"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/parthsingh23"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+          <a href="mailto:parthsingh1866@gmail.com">Email</a>
+          <a href="#top" aria-label="Back to top">Top &#8593;</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

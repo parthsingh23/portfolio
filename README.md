@@ -1,54 +1,24 @@
 # Parth Singh Portfolio
 
-Personal portfolio website built with Next.js and TypeScript.
+A simple, static personal portfolio built with plain HTML, CSS, and JavaScript.
 
 ## Live
 
 https://parth-sh.vercel.app/
 
-## Tech Stack
+## Files
 
-- Next.js
-- React
-- TypeScript
-- Tailwind CSS
-- shadcn/ui
-- Lucide
-- Vercel
+- `index.html` — Structure and content (Hero, Selected Work, About, Skills)
+- `styles.css` — Light warm-paper default theme, optional dark theme, responsive layout, and print styles
+- `script.js` — Progressive enhancements (theme toggle, header scroll border, one-click email copy, footer year)
+- `icon.svg` — Favicon
 
-## Features
+## Local Development
 
-- Responsive design
-- Project showcase
-- Skills overview
-
-## Sections
-
-- Hero
-- Projects
-- About
-- Skills
-
-## Featured Project
-
-### Sales Analytics Platform
-
-A full-stack analytics platform for exploring sales performance through KPIs, revenue trends, product rankings, regional breakdowns and category analysis.
-
-**Frontend:**  
-https://github.com/parthsingh23/SalesDashboard
-
-**Backend:**  
-https://github.com/parthsingh23/SalesAnalyticsAPI
-
-**Live:**  
-https://sales-dashboard-ebon-one.vercel.app/
-
-## Development
-
-Clone the repository and install dependencies:
+No build step or dependencies required. Open `index.html` directly in your browser, or serve the folder locally:
 
 ```bash
-npm install
-npm run dev
+python -m http.server 8000
 ```
+
+Then visit `http://localhost:8000`.

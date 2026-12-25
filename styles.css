@@ -407,6 +407,15 @@ main {
   user-select: none;
 }
 
+.project-note {
+  margin: 14px 0 0;
+  max-width: 620px;
+  font-size: 0.82rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
 .project-stack {
   margin: 20px 0 0;
   font-size: 0.75rem;
@@ -480,6 +489,10 @@ main {
   color: var(--text-muted);
 }
 
+.education-row {
+  grid-template-columns: 190px 1fr;
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
@@ -537,7 +550,8 @@ main {
     gap: 18px;
   }
 
-  .skills-row {
+  .skills-row,
+  .education-row {
     grid-template-columns: 1fr;
     gap: 4px;
   }
